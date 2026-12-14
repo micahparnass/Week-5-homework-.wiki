@@ -1,3 +1,5 @@
+My week 4 homework was an excellent lesson in the importance of designing pages with the expectation of expansion and contraction. I made a design that relied on a group of four images being displayed in a perfect grid; the images were meant to blend, making the grid appear as if it were only one image. But I coded the site in p5, and only transferred the code to GitHub when I was done writing it. The display size difference between a GitHub page and the p5 editor totally messed my design up and ruined the illusion I was hoping to capture. I kept this ruined grid as the final version because I thought it was a good conclusion to my project. I tried to troll the task of making a grid by making it appear as if the grid I made was not a grid, but my grid was messed up when it was resized, and my troll was trolled. 
+
 Design presentation link:
 https://docs.google.com/presentation/d/1jty5mWgGx7AuclxdvUU1x_JQJo33uMU2gaPPDvWkMvU/edit?usp=sharing 
 
